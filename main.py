@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+"""Copy the robot-baker entry.png to /output/entry.png and verify it."""
+
 import os
 import shutil
 import struct
